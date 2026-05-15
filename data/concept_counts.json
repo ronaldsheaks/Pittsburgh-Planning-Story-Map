@@ -1,0 +1,122 @@
+[
+  {
+    "concept":"zoning\/land use",
+    "total_count":5085,
+    "document_count":65,
+    "narrative_document_count":37
+  },
+  {
+    "concept":"mobility\/access",
+    "total_count":3887,
+    "document_count":65,
+    "narrative_document_count":36
+  },
+  {
+    "concept":"governance\/process",
+    "total_count":1237,
+    "document_count":56,
+    "narrative_document_count":34
+  },
+  {
+    "concept":"climate\/resilience",
+    "total_count":1082,
+    "document_count":39,
+    "narrative_document_count":32
+  },
+  {
+    "concept":"equity",
+    "total_count":374,
+    "document_count":39,
+    "narrative_document_count":31
+  },
+  {
+    "concept":"parks\/open space",
+    "total_count":4257,
+    "document_count":35,
+    "narrative_document_count":24
+  },
+  {
+    "concept":"safety",
+    "total_count":971,
+    "document_count":35,
+    "narrative_document_count":20
+  },
+  {
+    "concept":"public engagement",
+    "total_count":813,
+    "document_count":34,
+    "narrative_document_count":25
+  },
+  {
+    "concept":"public art\/cultural heritage",
+    "total_count":1183,
+    "document_count":33,
+    "narrative_document_count":25
+  },
+  {
+    "concept":"energy",
+    "total_count":1010,
+    "document_count":32,
+    "narrative_document_count":24
+  },
+  {
+    "concept":"green infrastructure",
+    "total_count":1350,
+    "document_count":31,
+    "narrative_document_count":22
+  },
+  {
+    "concept":"public realm\/design",
+    "total_count":389,
+    "document_count":24,
+    "narrative_document_count":14
+  },
+  {
+    "concept":"riverfront\/watershed",
+    "total_count":1065,
+    "document_count":23,
+    "narrative_document_count":17
+  },
+  {
+    "concept":"affordable housing",
+    "total_count":261,
+    "document_count":23,
+    "narrative_document_count":18
+  },
+  {
+    "concept":"building reuse\/preservation",
+    "total_count":779,
+    "document_count":22,
+    "narrative_document_count":14
+  },
+  {
+    "concept":"economic development",
+    "total_count":687,
+    "document_count":21,
+    "narrative_document_count":17
+  },
+  {
+    "concept":"neighborhood identity",
+    "total_count":388,
+    "document_count":21,
+    "narrative_document_count":17
+  },
+  {
+    "concept":"vacant land",
+    "total_count":107,
+    "document_count":18,
+    "narrative_document_count":12
+  },
+  {
+    "concept":"transit-oriented development",
+    "total_count":1081,
+    "document_count":11,
+    "narrative_document_count":9
+  },
+  {
+    "concept":"food access",
+    "total_count":212,
+    "document_count":11,
+    "narrative_document_count":9
+  }
+]

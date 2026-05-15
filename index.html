@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pittsburgh Planning Atlas</title>
+  <meta name="description" content="An LLM-assisted story map reading Pittsburgh's planning documents as one civic corpus." />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <div class="progress-bar" id="progressBar"></div>
+
+  <header class="topbar" aria-label="Story map navigation">
+    <a class="brand" href="#top" aria-label="Pittsburgh Planning Atlas home">
+      <span class="brand-mark"></span>
+      <span>Pittsburgh Planning Atlas</span>
+    </a>
+    <nav class="nav-links" aria-label="Story sections">
+      <a href="#summary">Summary</a>
+      <a href="#story">Story</a>
+      <a href="#patterns">LLM Patterns</a>
+      <a href="#method">Method</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="cover" id="cover" aria-label="Cover">
+      <div class="cover-bg" aria-hidden="true"></div>
+      <div class="cover-content">
+                <h1>Pittsburgh’s planning archive, read as one civic story.</h1>
+        <p class="lead">
+          This story map turns scattered planning initiatives into a public-facing narrative:
+          a citywide pattern of land use, mobility, equity, climate resilience, culture,
+          neighborhood identity, and long-range readiness.
+        </p>
+        <div class="cover-actions">
+          <a class="button primary" href="#summary">Begin story</a>
+          <a class="button ghost" href="#patterns">Explore patterns</a>
+        </div>
+      </div>
+      <div class="scroll-cue" aria-hidden="true">Scroll</div>
+    </section>
+
+    <section class="intro-panel" id="summary">
+      <div class="section-kicker">Executive summary</div>
+      <h2>A comprehensive plan without a single document</h2>
+      <div class="intro-grid">
+        <div class="intro-copy">
+          <p>
+            Pittsburgh’s planning language clusters around land use, mobility, governance,
+            climate resilience, equity, open space, public engagement, cultural heritage,
+            and neighborhood identity.
+          </p>
+          <p>
+            Even before a full citywide comprehensive plan is finalized, the city has a working
+            planning logic distributed across neighborhood plans, performance-point guides,
+            public engagement frameworks, right-of-way standards, sustainability reports,
+            cultural heritage work, public art inventories, zoning materials, and open-space plans.
+          </p>
+          <p>
+            The emerging story is not only about growth. It is about <strong>development without
+            displacement</strong>, neighborhood self-determination, environmental repair,
+            mobility access, public-realm quality, and the tension between citywide standards
+            and neighborhood-specific histories.
+          </p>
+        </div>
+        <aside class="concept-map-card" aria-label="Conceptual relationship map">
+          <div class="concept-map" id="conceptMap">
+            <span class="ribbon ribbon-a"></span>
+            <span class="ribbon ribbon-b"></span>
+            <span class="pill pill-equity">Equity</span>
+            <span class="pill pill-mobility">Mobility</span>
+            <span class="pill pill-climate">Climate</span>
+            <span class="pill pill-housing">Housing</span>
+            <span class="pill pill-culture">Culture</span>
+          </div>
+          <p class="caption">
+            Conceptual relationship map showing how recurring planning themes overlap across
+            Pittsburgh’s corpus. Line crossings represent thematic intersections, not fixed
+            geographic corridors.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="story-section" id="story">
+      <div class="sticky-visual" aria-hidden="true">
+        <img id="activeHero" src="assets/images/hero-patchwork.jpeg" alt="" />
+        <div class="visual-scrim"></div>
+        <div class="visual-label">
+          <span id="activeNumber">Narrative 01</span>
+          <strong id="activeTitle">The Patchwork Plan</strong>
+        </div>
+      </div>
+
+      <div class="story-copy" id="storyCopy">
+        <div class="story-intro">
+          <p class="section-kicker">Narrative structure</p>
+          <h2>Scroll through the planning logic</h2>
+          <p>
+            Each chapter pairs a hero image with a short analytical reading. The design behaves
+            like a story map: the image field holds while the narrative cards advance through
+            the corpus logic.
+          </p>
+        </div>
+
+        <article class="chapter-card active" id="chapter-patchwork" data-id="patchwork" data-image="assets/images/hero-patchwork.jpeg" data-title="The Patchwork Plan" data-number="Narrative 01">
+          <span class="chapter-num">01</span>
+          <h3>The Patchwork Plan</h3>
+          <p class="dek">Pittsburgh’s planning corpus substitutes for a single completed comprehensive plan.</p>
+          <p>The corpus shows a city planning itself through many partial frameworks: neighborhood plans, open-space plans, zoning materials, right-of-way standards, public-art inventories, climate and resilience reports, mobility guides, and engagement frameworks.</p>
+          <p>Instead of reading this as fragmentation alone, the story map treats the patchwork as evidence of an existing planning logic. The LLM helps reveal how recurring themes travel across documents and begin to form a citywide civic vocabulary.</p>
+          <div class="tags"><span>Planning ecosystem</span><span>Distributed policy language</span><span>Citywide synthesis layer</span></div>
+        </article>
+
+        <article class="chapter-card" id="chapter-neighborhoods" data-id="neighborhoods" data-image="assets/images/hero-neighborhoods.jpeg" data-title="Neighborhoods as Planning Engines" data-number="Narrative 02">
+          <span class="chapter-num">02</span>
+          <h3>Neighborhoods as Planning Engines</h3>
+          <p class="dek">Local plans translate citywide ideals into neighborhood-specific priorities.</p>
+          <p>Neighborhood documents give the story map its ground-level scale. They show how broad values such as equity, housing, economic opportunity, public amenities, and identity become place-specific planning choices.</p>
+          <p>This section frames neighborhoods not as isolated case studies, but as engines that produce the city’s planning language from the ground up.</p>
+          <div class="tags"><span>Homewood</span><span>Hazelwood</span><span>Manchester-Chateau</span><span>Hill District</span><span>EcoInnovation</span></div>
+        </article>
+
+        <article class="chapter-card" id="chapter-landuse" data-id="landuse" data-image="assets/images/hero-landuse.jpeg" data-title="Equity + Climate + Land Use" data-number="Narrative 03">
+          <span class="chapter-num">03</span>
+          <h3>Equity + Climate + Land Use</h3>
+          <p class="dek">Concept correlations show that social equity, resilience, energy, and zoning repeatedly appear together.</p>
+          <p>The strongest conceptual overlaps in the corpus connect equity with climate resilience, energy, land use, and infrastructure. That matters because it suggests planning documents are not treating climate as only an environmental issue or equity as only a social issue.</p>
+          <p>The story-map reading is simple: where Pittsburgh chooses to grow, preserve, repair, zone, build, and invest will also shape who benefits from climate readiness and who absorbs future risk.</p>
+          <div class="tags"><span>Environmental justice</span><span>Resilience</span><span>Zoning</span><span>Energy</span><span>Infrastructure</span></div>
+        </article>
+
+        <article class="chapter-card" id="chapter-mobility" data-id="mobility" data-image="assets/images/hero-mobility.jpeg" data-title="Mobility + Public Realm" data-number="Narrative 04">
+          <span class="chapter-num">04</span>
+          <h3>Mobility + Public Realm</h3>
+          <p class="dek">Right-of-way language connects bike, sidewalk, ADA, transit, safety, and streetscape planning.</p>
+          <p>Mobility planning in the corpus is about more than moving vehicles. It links sidewalks, ADA access, bike routes, transit, complete streets, public realm quality, and safety into one right-of-way story.</p>
+          <p>In the story map, mobility becomes the connective tissue between neighborhoods, investment areas, public spaces, and long-range citywide goals.</p>
+          <div class="tags"><span>Access</span><span>Safety</span><span>Transit</span><span>Sidewalks</span><span>Bike routes</span><span>Public realm</span></div>
+        </article>
+
+        <article class="chapter-card" id="chapter-heritage" data-id="heritage" data-image="assets/images/hero-heritage.jpeg" data-title="Culture, Heritage, and Memory" data-number="Narrative 05">
+          <span class="chapter-num">05</span>
+          <h3>Culture, Heritage, and Memory</h3>
+          <p class="dek">Public art, historic preservation, cultural heritage, and neighborhood identity become civic infrastructure.</p>
+          <p>The corpus repeatedly returns to culture through public art, preservation, neighborhood identity, historic places, and civic memory. These are not decorative categories; they help explain how communities maintain continuity during reinvestment and change.</p>
+          <p>This section treats memory as infrastructure: a planning asset that shapes belonging, legitimacy, and neighborhood futures.</p>
+          <div class="tags"><span>Public art</span><span>Preservation</span><span>Civic memory</span><span>Neighborhood identity</span></div>
+        </article>
+
+        <article class="chapter-card" id="chapter-pgh2050" data-id="pgh2050" data-image="assets/images/hero-pgh2050.jpeg" data-title="PGH2050 Readiness" data-number="Narrative 06">
+          <span class="chapter-num">06</span>
+          <h3>PGH2050 Readiness</h3>
+          <p class="dek">The emerging citywide comprehensive plan can absorb and synthesize existing planning signals.</p>
+          <p>PGH2050 becomes the synthesis layer. It can gather the lessons already distributed across neighborhood, mobility, climate, housing, cultural heritage, public realm, and land-use documents.</p>
+          <p>The value of the LLM app is that it can help the city read its own planning archive before the comprehensive plan is finalized: where the language converges, where priorities repeat, and where unresolved tensions remain.</p>
+          <div class="tags"><span>Synthesis</span><span>Long-range framework</span><span>Planning archive</span><span>Decision-making</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="patterns" id="patterns">
+      <div class="patterns-header">
+        <p class="section-kicker">LLM pattern layer</p>
+        <h2>Recurring ideas become evidence</h2>
+        <p>
+          This section keeps the app analytical without turning it into a spreadsheet. Counts,
+          co-occurrences, and phrases support the narrative while preserving the visual story-map flow.
+        </p>
+      </div>
+
+      <div class="pattern-grid">
+        <article class="data-card">
+          <div class="data-card-head">
+            <span>Concept frequency</span>
+            <button class="mini-button" data-target="concepts">Show top 12</button>
+          </div>
+          <div id="conceptBars" class="bars" aria-label="Concept frequency bars"></div>
+        </article>
+
+        <article class="data-card">
+          <div class="data-card-head">
+            <span>Theme correlations</span>
+            <button class="mini-button" data-target="correlations">Show strongest pairs</button>
+          </div>
+          <div id="correlationList" class="correlations" aria-label="Concept correlations"></div>
+        </article>
+
+        <article class="data-card phrase-card">
+          <div class="data-card-head">
+            <span>Phrase signal</span>
+            <button class="mini-button" data-target="phrases">Refresh layout</button>
+          </div>
+          <div id="phraseCloud" class="phrase-cloud" aria-label="Phrase cloud"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="method" id="method">
+      <div>
+        <p class="section-kicker">Transparent pipeline</p>
+        <h2>The model is a black box, but the system around it is transparent.</h2>
+      </div>
+      <div class="method-steps">
+        <article>
+          <span>01</span>
+          <h3>Corpus inventory</h3>
+          <p>Collect planning documents, normalize filenames, and preserve a manifest of source materials.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Deduplicate quietly</h3>
+          <p>Use file hashes, text hashes, document titles, and near-similarity checks so repeated PDFs do not distort the reading.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Extract signals</h3>
+          <p>Count recurring phrases, classify planning concepts, and identify documents where concepts appear together.</p>
+        </article>
+        <article>
+          <span>04</span>
+          <h3>Human synthesis</h3>
+          <p>Translate the machine-readable pattern layer into a civic narrative that can be reviewed, edited, and defended.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><p>Pittsburgh Planning Atlas</p></footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>

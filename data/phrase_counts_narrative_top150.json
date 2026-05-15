@@ -1,0 +1,902 @@
+[
+  {
+    "phrase":"zoning code",
+    "total_count":86,
+    "document_count":24,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"public art",
+    "total_count":410,
+    "document_count":18,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"open space",
+    "total_count":208,
+    "document_count":18,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"allegheny county",
+    "total_count":404,
+    "document_count":16,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"affordable housing",
+    "total_count":190,
+    "document_count":16,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"redevelopment authority",
+    "total_count":102,
+    "document_count":16,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"urban redevelopment",
+    "total_count":98,
+    "document_count":16,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"urban redevelopment authority",
+    "total_count":98,
+    "document_count":16,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"pittsburghpa gov",
+    "total_count":38,
+    "document_count":16,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"quality life",
+    "total_count":76,
+    "document_count":15,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"property owners",
+    "total_count":71,
+    "document_count":15,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"decision making",
+    "total_count":56,
+    "document_count":14,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"30 days",
+    "total_count":30,
+    "document_count":14,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"resilience equity",
+    "total_count":15,
+    "document_count":14,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"non profit",
+    "total_count":64,
+    "document_count":13,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"best practices",
+    "total_count":55,
+    "document_count":13,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"public works",
+    "total_count":47,
+    "document_count":13,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"continue grow",
+    "total_count":17,
+    "document_count":13,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"equity opportunity",
+    "total_count":14,
+    "document_count":13,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"public engagement",
+    "total_count":428,
+    "document_count":12,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"public safety",
+    "total_count":86,
+    "document_count":12,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"performance points",
+    "total_count":83,
+    "document_count":12,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"performance point",
+    "total_count":71,
+    "document_count":12,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"mobility infrastructure",
+    "total_count":49,
+    "document_count":12,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"short term",
+    "total_count":40,
+    "document_count":12,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"public private",
+    "total_count":36,
+    "document_count":12,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"zoning review",
+    "total_count":28,
+    "document_count":12,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"approach land",
+    "total_count":12,
+    "document_count":12,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"approach land incorporates",
+    "total_count":12,
+    "document_count":12,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"approach land incorporates sustainability",
+    "total_count":12,
+    "document_count":12,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"consistent approach",
+    "total_count":12,
+    "document_count":12,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"consistent approach land",
+    "total_count":12,
+    "document_count":12,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"consistent approach land incorporates",
+    "total_count":12,
+    "document_count":12,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"establishes sustains",
+    "total_count":12,
+    "document_count":12,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"establishes sustains orderly",
+    "total_count":12,
+    "document_count":12,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"establishes sustains orderly consistent",
+    "total_count":12,
+    "document_count":12,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"incorporates sustainability",
+    "total_count":12,
+    "document_count":12,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"land incorporates",
+    "total_count":12,
+    "document_count":12,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"land incorporates sustainability",
+    "total_count":12,
+    "document_count":12,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"opportunity work",
+    "total_count":12,
+    "document_count":12,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"orderly consistent",
+    "total_count":12,
+    "document_count":12,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"orderly consistent approach",
+    "total_count":12,
+    "document_count":12,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"orderly consistent approach land",
+    "total_count":12,
+    "document_count":12,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"resilience equity opportunity",
+    "total_count":12,
+    "document_count":12,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"sustains orderly",
+    "total_count":12,
+    "document_count":12,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"sustains orderly consistent",
+    "total_count":12,
+    "document_count":12,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"sustains orderly consistent approach",
+    "total_count":12,
+    "document_count":12,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"steering committee",
+    "total_count":155,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"long term",
+    "total_count":123,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"green infrastructure",
+    "total_count":101,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"east liberty",
+    "total_count":74,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"right way",
+    "total_count":72,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"energy efficiency",
+    "total_count":65,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"high quality",
+    "total_count":63,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"public realm",
+    "total_count":62,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"open spaces",
+    "total_count":43,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"public meeting",
+    "total_count":42,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"sustainability resilience",
+    "total_count":37,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"public meetings",
+    "total_count":36,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"renewable energy",
+    "total_count":34,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"dcp staff",
+    "total_count":30,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"improve quality",
+    "total_count":26,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"carnegie mellon",
+    "total_count":24,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"carnegie mellon university",
+    "total_count":22,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"mellon university",
+    "total_count":22,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"technical support",
+    "total_count":19,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"meeting staff",
+    "total_count":18,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"commission approval",
+    "total_count":16,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"scope work",
+    "total_count":15,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"western pennsylvania",
+    "total_count":15,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"staff zoning",
+    "total_count":12,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"dcp establishes",
+    "total_count":11,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"dcp establishes sustains",
+    "total_count":11,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"dcp establishes sustains orderly",
+    "total_count":11,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"design resilience",
+    "total_count":11,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"design resilience equity",
+    "total_count":11,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"design resilience equity opportunity",
+    "total_count":11,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"equity opportunity work",
+    "total_count":11,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"incorporates sustainability design",
+    "total_count":11,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"incorporates sustainability design resilience",
+    "total_count":11,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"land incorporates sustainability design",
+    "total_count":11,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"remaining affordable",
+    "total_count":11,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"resilience equity opportunity work",
+    "total_count":11,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"sustainability design",
+    "total_count":11,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"sustainability design resilience",
+    "total_count":11,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"sustainability design resilience equity",
+    "total_count":11,
+    "document_count":11,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"port authority",
+    "total_count":365,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"authority allegheny",
+    "total_count":269,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"authority allegheny county",
+    "total_count":269,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"port authority allegheny",
+    "total_count":265,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"port authority allegheny county",
+    "total_count":265,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"air quality",
+    "total_count":116,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"public health",
+    "total_count":112,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"low income",
+    "total_count":81,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"real estate",
+    "total_count":58,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"climate action",
+    "total_count":51,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"north shore",
+    "total_count":38,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"preliminary performance",
+    "total_count":37,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"general public",
+    "total_count":36,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"civic design",
+    "total_count":32,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"built environment",
+    "total_count":30,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"points 915",
+    "total_count":28,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"performance point meeting",
+    "total_count":27,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"point meeting",
+    "total_count":27,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"preliminary performance point",
+    "total_count":27,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"preliminary performance point meeting",
+    "total_count":27,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"pre meeting",
+    "total_count":26,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"energy efficient",
+    "total_count":25,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"large scale",
+    "total_count":23,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"pedestrian access",
+    "total_count":23,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"defined terms",
+    "total_count":20,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"public transportation",
+    "total_count":19,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"construction costs",
+    "total_count":18,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"make sure",
+    "total_count":14,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"set forth",
+    "total_count":14,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"pursue performance",
+    "total_count":12,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"pursue performance points",
+    "total_count":11,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"staff staff",
+    "total_count":11,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"ability continue",
+    "total_count":10,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"ability continue grow",
+    "total_count":10,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"ability continue grow succeed",
+    "total_count":10,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"affordable citizens",
+    "total_count":10,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"affordable citizens sustainable",
+    "total_count":10,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"affordable citizens sustainable demands",
+    "total_count":10,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"apply defined",
+    "total_count":10,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"apply defined terms",
+    "total_count":10,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"apply defined terms remain",
+    "total_count":10,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"attendance meeting",
+    "total_count":10,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"attendance meeting staff",
+    "total_count":10,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"attendance meeting staff zoning",
+    "total_count":10,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"brief description",
+    "total_count":10,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"capitalized words",
+    "total_count":10,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"citizens sustainable",
+    "total_count":10,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"citizens sustainable demands",
+    "total_count":10,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"citizens sustainable demands environment",
+    "total_count":10,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"code listed",
+    "total_count":10,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"code listed reference",
+    "total_count":10,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"common ordinary",
+    "total_count":10,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"common ordinary meaning",
+    "total_count":10,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"completed meeting",
+    "total_count":10,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"continue grow succeed",
+    "total_count":10,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"continue grow succeed time",
+    "total_count":10,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"dcp staff schedule",
+    "total_count":10,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"dcp staff schedule preliminary",
+    "total_count":10,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"defined given",
+    "total_count":10,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"defined given common",
+    "total_count":10,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"defined given common ordinary",
+    "total_count":10,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"defined terms capitalized",
+    "total_count":10,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"defined terms capitalized words",
+    "total_count":10,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  },
+  {
+    "phrase":"defined terms remain",
+    "total_count":10,
+    "document_count":10,
+    "subset":"planning_narrative_subset"
+  }
+]

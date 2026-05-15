@@ -1,0 +1,422 @@
+[
+  {
+    "concept_a":"equity",
+    "concept_b":"climate\/resilience",
+    "co_document_count":34,
+    "jaccard":0.773,
+    "phi":0.795
+  },
+  {
+    "concept_a":"equity",
+    "concept_b":"energy",
+    "co_document_count":28,
+    "jaccard":0.651,
+    "phi":0.689
+  },
+  {
+    "concept_a":"zoning\/land use",
+    "concept_b":"governance\/process",
+    "co_document_count":47,
+    "jaccard":0.635,
+    "phi":0.478
+  },
+  {
+    "concept_a":"climate\/resilience",
+    "concept_b":"energy",
+    "co_document_count":27,
+    "jaccard":0.614,
+    "phi":0.645
+  },
+  {
+    "concept_a":"neighborhood identity",
+    "concept_b":"public realm\/design",
+    "co_document_count":17,
+    "jaccard":0.607,
+    "phi":0.691
+  },
+  {
+    "concept_a":"green infrastructure",
+    "concept_b":"economic development",
+    "co_document_count":19,
+    "jaccard":0.576,
+    "phi":0.667
+  },
+  {
+    "concept_a":"climate\/resilience",
+    "concept_b":"parks\/open space",
+    "co_document_count":27,
+    "jaccard":0.574,
+    "phi":0.583
+  },
+  {
+    "concept_a":"green infrastructure",
+    "concept_b":"parks\/open space",
+    "co_document_count":24,
+    "jaccard":0.571,
+    "phi":0.604
+  },
+  {
+    "concept_a":"affordable housing",
+    "concept_b":"energy",
+    "co_document_count":20,
+    "jaccard":0.571,
+    "phi":0.649
+  },
+  {
+    "concept_a":"riverfront\/watershed",
+    "concept_b":"economic development",
+    "co_document_count":16,
+    "jaccard":0.571,
+    "phi":0.655
+  },
+  {
+    "concept_a":"mobility\/access",
+    "concept_b":"zoning\/land use",
+    "co_document_count":47,
+    "jaccard":0.566,
+    "phi":0.262
+  },
+  {
+    "concept_a":"parks\/open space",
+    "concept_b":"economic development",
+    "co_document_count":20,
+    "jaccard":0.556,
+    "phi":0.656
+  },
+  {
+    "concept_a":"equity",
+    "concept_b":"affordable housing",
+    "co_document_count":22,
+    "jaccard":0.55,
+    "phi":0.64
+  },
+  {
+    "concept_a":"public engagement",
+    "concept_b":"green infrastructure",
+    "co_document_count":23,
+    "jaccard":0.548,
+    "phi":0.577
+  },
+  {
+    "concept_a":"public art\/cultural heritage",
+    "concept_b":"neighborhood identity",
+    "co_document_count":19,
+    "jaccard":0.543,
+    "phi":0.635
+  },
+  {
+    "concept_a":"public art\/cultural heritage",
+    "concept_b":"public realm\/design",
+    "co_document_count":20,
+    "jaccard":0.541,
+    "phi":0.607
+  },
+  {
+    "concept_a":"mobility\/access",
+    "concept_b":"parks\/open space",
+    "co_document_count":35,
+    "jaccard":0.538,
+    "phi":0.552
+  },
+  {
+    "concept_a":"green infrastructure",
+    "concept_b":"energy",
+    "co_document_count":22,
+    "jaccard":0.537,
+    "phi":0.568
+  },
+  {
+    "concept_a":"public engagement",
+    "concept_b":"parks\/open space",
+    "co_document_count":24,
+    "jaccard":0.533,
+    "phi":0.545
+  },
+  {
+    "concept_a":"equity",
+    "concept_b":"zoning\/land use",
+    "co_document_count":36,
+    "jaccard":0.529,
+    "phi":0.477
+  },
+  {
+    "concept_a":"climate\/resilience",
+    "concept_b":"zoning\/land use",
+    "co_document_count":36,
+    "jaccard":0.529,
+    "phi":0.477
+  },
+  {
+    "concept_a":"parks\/open space",
+    "concept_b":"safety",
+    "co_document_count":24,
+    "jaccard":0.522,
+    "phi":0.526
+  },
+  {
+    "concept_a":"economic development",
+    "concept_b":"energy",
+    "co_document_count":18,
+    "jaccard":0.514,
+    "phi":0.599
+  },
+  {
+    "concept_a":"equity",
+    "concept_b":"parks\/open space",
+    "co_document_count":25,
+    "jaccard":0.51,
+    "phi":0.499
+  },
+  {
+    "concept_a":"equity",
+    "concept_b":"public art\/cultural heritage",
+    "co_document_count":24,
+    "jaccard":0.5,
+    "phi":0.496
+  },
+  {
+    "concept_a":"equity",
+    "concept_b":"economic development",
+    "co_document_count":20,
+    "jaccard":0.5,
+    "phi":0.6
+  },
+  {
+    "concept_a":"climate\/resilience",
+    "concept_b":"economic development",
+    "co_document_count":20,
+    "jaccard":0.5,
+    "phi":0.6
+  },
+  {
+    "concept_a":"economic development",
+    "concept_b":"vacant land",
+    "co_document_count":13,
+    "jaccard":0.5,
+    "phi":0.593
+  },
+  {
+    "concept_a":"mobility\/access",
+    "concept_b":"governance\/process",
+    "co_document_count":40,
+    "jaccard":0.494,
+    "phi":0.199
+  },
+  {
+    "concept_a":"mobility\/access",
+    "concept_b":"safety",
+    "co_document_count":33,
+    "jaccard":0.493,
+    "phi":0.468
+  },
+  {
+    "concept_a":"equity",
+    "concept_b":"public engagement",
+    "co_document_count":24,
+    "jaccard":0.49,
+    "phi":0.476
+  },
+  {
+    "concept_a":"green infrastructure",
+    "concept_b":"climate\/resilience",
+    "co_document_count":23,
+    "jaccard":0.489,
+    "phi":0.494
+  },
+  {
+    "concept_a":"parks\/open space",
+    "concept_b":"energy",
+    "co_document_count":22,
+    "jaccard":0.489,
+    "phi":0.495
+  },
+  {
+    "concept_a":"green infrastructure",
+    "concept_b":"vacant land",
+    "co_document_count":16,
+    "jaccard":0.485,
+    "phi":0.591
+  },
+  {
+    "concept_a":"building reuse\/preservation",
+    "concept_b":"public realm\/design",
+    "co_document_count":15,
+    "jaccard":0.484,
+    "phi":0.555
+  },
+  {
+    "concept_a":"neighborhood identity",
+    "concept_b":"building reuse\/preservation",
+    "co_document_count":14,
+    "jaccard":0.483,
+    "phi":0.561
+  },
+  {
+    "concept_a":"transit-oriented development",
+    "concept_b":"riverfront\/watershed",
+    "co_document_count":11,
+    "jaccard":0.478,
+    "phi":0.645
+  },
+  {
+    "concept_a":"affordable housing",
+    "concept_b":"climate\/resilience",
+    "co_document_count":20,
+    "jaccard":0.476,
+    "phi":0.544
+  },
+  {
+    "concept_a":"parks\/open space",
+    "concept_b":"public realm\/design",
+    "co_document_count":19,
+    "jaccard":0.475,
+    "phi":0.528
+  },
+  {
+    "concept_a":"zoning\/land use",
+    "concept_b":"energy",
+    "co_document_count":31,
+    "jaccard":0.47,
+    "phi":0.473
+  },
+  {
+    "concept_a":"climate\/resilience",
+    "concept_b":"public art\/cultural heritage",
+    "co_document_count":23,
+    "jaccard":0.469,
+    "phi":0.453
+  },
+  {
+    "concept_a":"green infrastructure",
+    "concept_b":"safety",
+    "co_document_count":21,
+    "jaccard":0.467,
+    "phi":0.47
+  },
+  {
+    "concept_a":"equity",
+    "concept_b":"mobility\/access",
+    "co_document_count":33,
+    "jaccard":0.465,
+    "phi":0.354
+  },
+  {
+    "concept_a":"mobility\/access",
+    "concept_b":"climate\/resilience",
+    "co_document_count":33,
+    "jaccard":0.465,
+    "phi":0.354
+  },
+  {
+    "concept_a":"riverfront\/watershed",
+    "concept_b":"vacant land",
+    "co_document_count":13,
+    "jaccard":0.464,
+    "phi":0.552
+  },
+  {
+    "concept_a":"equity",
+    "concept_b":"governance\/process",
+    "co_document_count":30,
+    "jaccard":0.462,
+    "phi":0.359
+  },
+  {
+    "concept_a":"climate\/resilience",
+    "concept_b":"governance\/process",
+    "co_document_count":30,
+    "jaccard":0.462,
+    "phi":0.359
+  },
+  {
+    "concept_a":"public engagement",
+    "concept_b":"climate\/resilience",
+    "co_document_count":23,
+    "jaccard":0.46,
+    "phi":0.434
+  },
+  {
+    "concept_a":"green infrastructure",
+    "concept_b":"riverfront\/watershed",
+    "co_document_count":17,
+    "jaccard":0.459,
+    "phi":0.514
+  },
+  {
+    "concept_a":"equity",
+    "concept_b":"green infrastructure",
+    "co_document_count":22,
+    "jaccard":0.458,
+    "phi":0.45
+  },
+  {
+    "concept_a":"riverfront\/watershed",
+    "concept_b":"building reuse\/preservation",
+    "co_document_count":14,
+    "jaccard":0.452,
+    "phi":0.518
+  },
+  {
+    "concept_a":"economic development",
+    "concept_b":"public realm\/design",
+    "co_document_count":14,
+    "jaccard":0.452,
+    "phi":0.52
+  },
+  {
+    "concept_a":"riverfront\/watershed",
+    "concept_b":"parks\/open space",
+    "co_document_count":18,
+    "jaccard":0.45,
+    "phi":0.503
+  },
+  {
+    "concept_a":"riverfront\/watershed",
+    "concept_b":"safety",
+    "co_document_count":18,
+    "jaccard":0.45,
+    "phi":0.503
+  },
+  {
+    "concept_a":"transit-oriented development",
+    "concept_b":"vacant land",
+    "co_document_count":9,
+    "jaccard":0.45,
+    "phi":0.586
+  },
+  {
+    "concept_a":"food access",
+    "concept_b":"vacant land",
+    "co_document_count":9,
+    "jaccard":0.45,
+    "phi":0.586
+  },
+  {
+    "concept_a":"zoning\/land use",
+    "concept_b":"safety",
+    "co_document_count":31,
+    "jaccard":0.449,
+    "phi":0.384
+  },
+  {
+    "concept_a":"parks\/open space",
+    "concept_b":"public art\/cultural heritage",
+    "co_document_count":21,
+    "jaccard":0.447,
+    "phi":0.433
+  },
+  {
+    "concept_a":"public engagement",
+    "concept_b":"economic development",
+    "co_document_count":17,
+    "jaccard":0.447,
+    "phi":0.517
+  },
+  {
+    "concept_a":"green infrastructure",
+    "concept_b":"public realm\/design",
+    "co_document_count":17,
+    "jaccard":0.447,
+    "phi":0.491
+  }
+]

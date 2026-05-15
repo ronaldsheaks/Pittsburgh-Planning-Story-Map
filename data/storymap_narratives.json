@@ -1,0 +1,600 @@
+{
+  "narratives": [
+    {
+      "id": "patchwork",
+      "num": "01",
+      "title": "The Patchwork Plan",
+      "shortTitle": "Patchwork",
+      "dek": "Pittsburgh\u2019s planning corpus substitutes for a single completed comprehensive plan.",
+      "image": "assets/images/hero-patchwork.jpeg",
+      "body": [
+        "The corpus shows a city planning itself through many partial frameworks: neighborhood plans, open-space plans, zoning materials, right-of-way standards, public-art inventories, climate and resilience reports, mobility guides, and engagement frameworks.",
+        "Instead of reading this as fragmentation alone, the story map treats the patchwork as evidence of an existing planning logic. The LLM helps reveal how recurring themes travel across documents and begin to form a citywide civic vocabulary."
+      ],
+      "signals": [
+        "Planning ecosystem",
+        "Distributed policy language",
+        "Citywide synthesis layer"
+      ],
+      "llmEvidence": [
+        {
+          "label": "Core recurring concepts",
+          "value": "land use, mobility, governance, climate, equity"
+        },
+        {
+          "label": "Planning mode",
+          "value": "distributed across many initiatives"
+        },
+        {
+          "label": "Story function",
+          "value": "establish the citywide frame"
+        }
+      ]
+    },
+    {
+      "id": "neighborhoods",
+      "num": "02",
+      "title": "Neighborhoods as Planning Engines",
+      "shortTitle": "Neighborhoods",
+      "dek": "Local plans translate citywide ideals into neighborhood-specific priorities.",
+      "image": "assets/images/hero-neighborhoods.jpeg",
+      "body": [
+        "Neighborhood documents give the story map its ground-level scale. They show how broad values such as equity, housing, economic opportunity, public amenities, and identity become place-specific planning choices.",
+        "This section frames neighborhoods not as isolated case studies, but as engines that produce the city\u2019s planning language from the ground up."
+      ],
+      "signals": [
+        "Homewood",
+        "Hazelwood",
+        "Manchester-Chateau",
+        "Hill District",
+        "EcoInnovation",
+        "Parks"
+      ],
+      "llmEvidence": [
+        {
+          "label": "Narrative role",
+          "value": "localize citywide planning priorities"
+        },
+        {
+          "label": "Recurring topics",
+          "value": "housing, economy, public amenities, identity"
+        },
+        {
+          "label": "Tension",
+          "value": "growth versus neighborhood self-determination"
+        }
+      ]
+    },
+    {
+      "id": "landuse",
+      "num": "03",
+      "title": "Equity + Climate + Land Use",
+      "shortTitle": "Land Use",
+      "dek": "Concept correlations show that social equity, resilience, energy, and zoning repeatedly appear together.",
+      "image": "assets/images/hero-landuse.jpeg",
+      "body": [
+        "The strongest conceptual overlaps in the corpus connect equity with climate resilience, energy, land use, and infrastructure. That matters because it suggests planning documents are not treating climate as only an environmental issue or equity as only a social issue.",
+        "The story-map reading is simple: where Pittsburgh chooses to grow, preserve, repair, zone, build, and invest will also shape who benefits from climate readiness and who absorbs future risk."
+      ],
+      "signals": [
+        "Environmental justice",
+        "Resilience",
+        "Zoning",
+        "Energy",
+        "Infrastructure"
+      ],
+      "llmEvidence": [
+        {
+          "label": "Strong co-occurrence",
+          "value": "equity + climate/resilience"
+        },
+        {
+          "label": "Policy link",
+          "value": "land-use decisions shape climate outcomes"
+        },
+        {
+          "label": "Planning concern",
+          "value": "development without displacement"
+        }
+      ]
+    },
+    {
+      "id": "mobility",
+      "num": "04",
+      "title": "Mobility + Public Realm",
+      "shortTitle": "Mobility",
+      "dek": "Right-of-way language connects bike, sidewalk, ADA, transit, safety, and streetscape planning.",
+      "image": "assets/images/hero-mobility.jpeg",
+      "body": [
+        "Mobility planning in the corpus is about more than moving vehicles. It links sidewalks, ADA access, bike routes, transit, complete streets, public realm quality, and safety into one right-of-way story.",
+        "In the story map, mobility becomes the connective tissue between neighborhoods, investment areas, public spaces, and long-range citywide goals."
+      ],
+      "signals": [
+        "Access",
+        "Safety",
+        "Transit",
+        "Sidewalks",
+        "Bike routes",
+        "Public realm"
+      ],
+      "llmEvidence": [
+        {
+          "label": "Corpus pattern",
+          "value": "mobility and access appear across many document types"
+        },
+        {
+          "label": "Story role",
+          "value": "connect neighborhoods and city systems"
+        },
+        {
+          "label": "Planning mode",
+          "value": "people-centered right-of-way"
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "num": "05",
+      "title": "Culture, Heritage, and Memory",
+      "shortTitle": "Culture",
+      "dek": "Public art, historic preservation, cultural heritage, and neighborhood identity become civic infrastructure.",
+      "image": "assets/images/hero-heritage.jpeg",
+      "body": [
+        "The corpus repeatedly returns to culture through public art, preservation, neighborhood identity, historic places, and civic memory. These are not decorative categories; they help explain how communities maintain continuity during reinvestment and change.",
+        "This section treats memory as infrastructure: a planning asset that shapes belonging, legitimacy, and neighborhood futures."
+      ],
+      "signals": [
+        "Public art",
+        "Preservation",
+        "Civic memory",
+        "Neighborhood identity"
+      ],
+      "llmEvidence": [
+        {
+          "label": "Recurring phrase family",
+          "value": "public art, historic preservation, cultural heritage"
+        },
+        {
+          "label": "Narrative purpose",
+          "value": "connect change to memory"
+        },
+        {
+          "label": "Planning tension",
+          "value": "reinvestment without erasure"
+        }
+      ]
+    },
+    {
+      "id": "pgh2050",
+      "num": "06",
+      "title": "PGH2050 Readiness",
+      "shortTitle": "PGH2050",
+      "dek": "The emerging citywide comprehensive plan can absorb and synthesize existing planning signals.",
+      "image": "assets/images/hero-pgh2050.jpeg",
+      "body": [
+        "PGH2050 becomes the synthesis layer. It can gather the lessons already distributed across neighborhood, mobility, climate, housing, cultural heritage, public realm, and land-use documents.",
+        "The value of the LLM app is that it can help the city read its own planning archive before the comprehensive plan is finalized: where the language converges, where priorities repeat, and where unresolved tensions remain."
+      ],
+      "signals": [
+        "Synthesis",
+        "Long-range framework",
+        "Planning archive",
+        "Decision-making"
+      ],
+      "llmEvidence": [
+        {
+          "label": "Closing frame",
+          "value": "from scattered initiatives to coordinated strategy"
+        },
+        {
+          "label": "LLM function",
+          "value": "identify patterns before synthesis"
+        },
+        {
+          "label": "Planning question",
+          "value": "what is already being said across the archive?"
+        }
+      ]
+    }
+  ],
+  "conceptCounts": [
+    {
+      "concept": "zoning/land use",
+      "total_count": 5085,
+      "document_count": 65,
+      "narrative_document_count": 37
+    },
+    {
+      "concept": "mobility/access",
+      "total_count": 3887,
+      "document_count": 65,
+      "narrative_document_count": 36
+    },
+    {
+      "concept": "governance/process",
+      "total_count": 1237,
+      "document_count": 56,
+      "narrative_document_count": 34
+    },
+    {
+      "concept": "climate/resilience",
+      "total_count": 1082,
+      "document_count": 39,
+      "narrative_document_count": 32
+    },
+    {
+      "concept": "equity",
+      "total_count": 374,
+      "document_count": 39,
+      "narrative_document_count": 31
+    },
+    {
+      "concept": "parks/open space",
+      "total_count": 4257,
+      "document_count": 35,
+      "narrative_document_count": 24
+    },
+    {
+      "concept": "safety",
+      "total_count": 971,
+      "document_count": 35,
+      "narrative_document_count": 20
+    },
+    {
+      "concept": "public engagement",
+      "total_count": 813,
+      "document_count": 34,
+      "narrative_document_count": 25
+    },
+    {
+      "concept": "public art/cultural heritage",
+      "total_count": 1183,
+      "document_count": 33,
+      "narrative_document_count": 25
+    },
+    {
+      "concept": "energy",
+      "total_count": 1010,
+      "document_count": 32,
+      "narrative_document_count": 24
+    },
+    {
+      "concept": "green infrastructure",
+      "total_count": 1350,
+      "document_count": 31,
+      "narrative_document_count": 22
+    },
+    {
+      "concept": "public realm/design",
+      "total_count": 389,
+      "document_count": 24,
+      "narrative_document_count": 14
+    }
+  ],
+  "conceptCorrelations": [
+    {
+      "concept_a": "equity",
+      "concept_b": "climate/resilience",
+      "co_document_count": 34,
+      "jaccard": 0.773,
+      "phi": 0.795
+    },
+    {
+      "concept_a": "equity",
+      "concept_b": "energy",
+      "co_document_count": 28,
+      "jaccard": 0.651,
+      "phi": 0.689
+    },
+    {
+      "concept_a": "zoning/land use",
+      "concept_b": "governance/process",
+      "co_document_count": 47,
+      "jaccard": 0.635,
+      "phi": 0.478
+    },
+    {
+      "concept_a": "climate/resilience",
+      "concept_b": "energy",
+      "co_document_count": 27,
+      "jaccard": 0.614,
+      "phi": 0.645
+    },
+    {
+      "concept_a": "neighborhood identity",
+      "concept_b": "public realm/design",
+      "co_document_count": 17,
+      "jaccard": 0.607,
+      "phi": 0.691
+    },
+    {
+      "concept_a": "green infrastructure",
+      "concept_b": "economic development",
+      "co_document_count": 19,
+      "jaccard": 0.576,
+      "phi": 0.667
+    },
+    {
+      "concept_a": "climate/resilience",
+      "concept_b": "parks/open space",
+      "co_document_count": 27,
+      "jaccard": 0.574,
+      "phi": 0.583
+    },
+    {
+      "concept_a": "green infrastructure",
+      "concept_b": "parks/open space",
+      "co_document_count": 24,
+      "jaccard": 0.571,
+      "phi": 0.604
+    },
+    {
+      "concept_a": "affordable housing",
+      "concept_b": "energy",
+      "co_document_count": 20,
+      "jaccard": 0.571,
+      "phi": 0.649
+    },
+    {
+      "concept_a": "riverfront/watershed",
+      "concept_b": "economic development",
+      "co_document_count": 16,
+      "jaccard": 0.571,
+      "phi": 0.655
+    },
+    {
+      "concept_a": "mobility/access",
+      "concept_b": "zoning/land use",
+      "co_document_count": 47,
+      "jaccard": 0.566,
+      "phi": 0.262
+    },
+    {
+      "concept_a": "parks/open space",
+      "concept_b": "economic development",
+      "co_document_count": 20,
+      "jaccard": 0.556,
+      "phi": 0.656
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "zoning code",
+      "total_count": 86,
+      "document_count": 24,
+      "subset": "planning_narrative_subset"
+    },
+    {
+      "phrase": "public art",
+      "total_count": 410,
+      "document_count": 18,
+      "subset": "planning_narrative_subset"
+    },
+    {
+      "phrase": "open space",
+      "total_count": 208,
+      "document_count": 18,
+      "subset": "planning_narrative_subset"
+    },
+    {
+      "phrase": "allegheny county",
+      "total_count": 404,
+      "document_count": 16,
+      "subset": "planning_narrative_subset"
+    },
+    {
+      "phrase": "affordable housing",
+      "total_count": 190,
+      "document_count": 16,
+      "subset": "planning_narrative_subset"
+    },
+    {
+      "phrase": "redevelopment authority",
+      "total_count": 102,
+      "document_count": 16,
+      "subset": "planning_narrative_subset"
+    },
+    {
+      "phrase": "urban redevelopment",
+      "total_count": 98,
+      "document_count": 16,
+      "subset": "planning_narrative_subset"
+    },
+    {
+      "phrase": "urban redevelopment authority",
+      "total_count": 98,
+      "document_count": 16,
+      "subset": "planning_narrative_subset"
+    },
+    {
+      "phrase": "pittsburghpa gov",
+      "total_count": 38,
+      "document_count": 16,
+      "subset": "planning_narrative_subset"
+    },
+    {
+      "phrase": "quality life",
+      "total_count": 76,
+      "document_count": 15,
+      "subset": "planning_narrative_subset"
+    },
+    {
+      "phrase": "property owners",
+      "total_count": 71,
+      "document_count": 15,
+      "subset": "planning_narrative_subset"
+    },
+    {
+      "phrase": "decision making",
+      "total_count": 56,
+      "document_count": 14,
+      "subset": "planning_narrative_subset"
+    },
+    {
+      "phrase": "30 days",
+      "total_count": 30,
+      "document_count": 14,
+      "subset": "planning_narrative_subset"
+    },
+    {
+      "phrase": "resilience equity",
+      "total_count": 15,
+      "document_count": 14,
+      "subset": "planning_narrative_subset"
+    },
+    {
+      "phrase": "non profit",
+      "total_count": 64,
+      "document_count": 13,
+      "subset": "planning_narrative_subset"
+    },
+    {
+      "phrase": "best practices",
+      "total_count": 55,
+      "document_count": 13,
+      "subset": "planning_narrative_subset"
+    },
+    {
+      "phrase": "public works",
+      "total_count": 47,
+      "document_count": 13,
+      "subset": "planning_narrative_subset"
+    },
+    {
+      "phrase": "continue grow",
+      "total_count": 17,
+      "document_count": 13,
+      "subset": "planning_narrative_subset"
+    },
+    {
+      "phrase": "equity opportunity",
+      "total_count": 14,
+      "document_count": 13,
+      "subset": "planning_narrative_subset"
+    },
+    {
+      "phrase": "public engagement",
+      "total_count": 428,
+      "document_count": 12,
+      "subset": "planning_narrative_subset"
+    },
+    {
+      "phrase": "public safety",
+      "total_count": 86,
+      "document_count": 12,
+      "subset": "planning_narrative_subset"
+    },
+    {
+      "phrase": "performance points",
+      "total_count": 83,
+      "document_count": 12,
+      "subset": "planning_narrative_subset"
+    },
+    {
+      "phrase": "performance point",
+      "total_count": 71,
+      "document_count": 12,
+      "subset": "planning_narrative_subset"
+    },
+    {
+      "phrase": "mobility infrastructure",
+      "total_count": 49,
+      "document_count": 12,
+      "subset": "planning_narrative_subset"
+    },
+    {
+      "phrase": "short term",
+      "total_count": 40,
+      "document_count": 12,
+      "subset": "planning_narrative_subset"
+    },
+    {
+      "phrase": "public private",
+      "total_count": 36,
+      "document_count": 12,
+      "subset": "planning_narrative_subset"
+    },
+    {
+      "phrase": "zoning review",
+      "total_count": 28,
+      "document_count": 12,
+      "subset": "planning_narrative_subset"
+    },
+    {
+      "phrase": "approach land",
+      "total_count": 12,
+      "document_count": 12,
+      "subset": "planning_narrative_subset"
+    },
+    {
+      "phrase": "approach land incorporates",
+      "total_count": 12,
+      "document_count": 12,
+      "subset": "planning_narrative_subset"
+    },
+    {
+      "phrase": "approach land incorporates sustainability",
+      "total_count": 12,
+      "document_count": 12,
+      "subset": "planning_narrative_subset"
+    }
+  ],
+  "categorySummary": [
+    {
+      "category_guess": "other_reference",
+      "documents": 20,
+      "pages": 242,
+      "text_chars": 361163
+    },
+    {
+      "category_guess": "mobility_right_of_way_standards",
+      "documents": 20,
+      "pages": 136,
+      "text_chars": 237315
+    },
+    {
+      "category_guess": "sustainability_resilience_environment",
+      "documents": 18,
+      "pages": 137,
+      "text_chars": 216844
+    },
+    {
+      "category_guess": "zoning_review_process",
+      "documents": 13,
+      "pages": 591,
+      "text_chars": 1507293
+    },
+    {
+      "category_guess": "development_equity_performance_guides",
+      "documents": 10,
+      "pages": 213,
+      "text_chars": 567567
+    },
+    {
+      "category_guess": "culture_history_public_art",
+      "documents": 9,
+      "pages": 384,
+      "text_chars": 535031
+    },
+    {
+      "category_guess": "engagement_governance",
+      "documents": 7,
+      "pages": 176,
+      "text_chars": 250020
+    },
+    {
+      "category_guess": "core_neighborhood_or_area_plan",
+      "documents": 7,
+      "pages": 1143,
+      "text_chars": 1699427
+    }
+  ],
+  "summary": {
+    "headline": "A comprehensive plan without a single document",
+    "body": [
+      "Pittsburgh\u2019s planning language clusters around land use, mobility, governance, climate resilience, equity, open space, public engagement, cultural heritage, and neighborhood identity.",
+      "Even before a full citywide comprehensive plan is finalized, the city has a working planning logic distributed across neighborhood plans, performance-point guides, public engagement frameworks, right-of-way standards, sustainability reports, cultural heritage work, public art inventories, zoning materials, and open-space plans.",
+      "The emerging story is not only about growth. It is about development without displacement, neighborhood self-determination, environmental repair, mobility access, public-realm quality, and the tension between citywide standards and neighborhood-specific histories."
+    ]
+  }
+}

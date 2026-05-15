@@ -1,0 +1,191 @@
+concept_a,concept_b,co_document_count,jaccard,phi
+equity,climate/resilience,34,0.773,0.795
+equity,energy,28,0.651,0.689
+zoning/land use,governance/process,47,0.635,0.478
+climate/resilience,energy,27,0.614,0.645
+neighborhood identity,public realm/design,17,0.607,0.691
+green infrastructure,economic development,19,0.576,0.667
+climate/resilience,parks/open space,27,0.574,0.583
+green infrastructure,parks/open space,24,0.571,0.604
+affordable housing,energy,20,0.571,0.649
+riverfront/watershed,economic development,16,0.571,0.655
+mobility/access,zoning/land use,47,0.566,0.262
+parks/open space,economic development,20,0.556,0.656
+equity,affordable housing,22,0.55,0.64
+public engagement,green infrastructure,23,0.548,0.577
+public art/cultural heritage,neighborhood identity,19,0.543,0.635
+public art/cultural heritage,public realm/design,20,0.541,0.607
+mobility/access,parks/open space,35,0.538,0.552
+green infrastructure,energy,22,0.537,0.568
+public engagement,parks/open space,24,0.533,0.545
+equity,zoning/land use,36,0.529,0.477
+climate/resilience,zoning/land use,36,0.529,0.477
+parks/open space,safety,24,0.522,0.526
+economic development,energy,18,0.514,0.599
+equity,parks/open space,25,0.51,0.499
+equity,public art/cultural heritage,24,0.5,0.496
+equity,economic development,20,0.5,0.6
+climate/resilience,economic development,20,0.5,0.6
+economic development,vacant land,13,0.5,0.593
+mobility/access,governance/process,40,0.494,0.199
+mobility/access,safety,33,0.493,0.468
+equity,public engagement,24,0.49,0.476
+green infrastructure,climate/resilience,23,0.489,0.494
+parks/open space,energy,22,0.489,0.495
+green infrastructure,vacant land,16,0.485,0.591
+building reuse/preservation,public realm/design,15,0.484,0.555
+neighborhood identity,building reuse/preservation,14,0.483,0.561
+transit-oriented development,riverfront/watershed,11,0.478,0.645
+affordable housing,climate/resilience,20,0.476,0.544
+parks/open space,public realm/design,19,0.475,0.528
+zoning/land use,energy,31,0.47,0.473
+climate/resilience,public art/cultural heritage,23,0.469,0.453
+green infrastructure,safety,21,0.467,0.47
+equity,mobility/access,33,0.465,0.354
+mobility/access,climate/resilience,33,0.465,0.354
+riverfront/watershed,vacant land,13,0.464,0.552
+equity,governance/process,30,0.462,0.359
+climate/resilience,governance/process,30,0.462,0.359
+public engagement,climate/resilience,23,0.46,0.434
+green infrastructure,riverfront/watershed,17,0.459,0.514
+equity,green infrastructure,22,0.458,0.45
+riverfront/watershed,building reuse/preservation,14,0.452,0.518
+economic development,public realm/design,14,0.452,0.52
+riverfront/watershed,parks/open space,18,0.45,0.503
+riverfront/watershed,safety,18,0.45,0.503
+transit-oriented development,vacant land,9,0.45,0.586
+food access,vacant land,9,0.45,0.586
+zoning/land use,safety,31,0.449,0.384
+parks/open space,public art/cultural heritage,21,0.447,0.433
+public engagement,economic development,17,0.447,0.517
+green infrastructure,public realm/design,17,0.447,0.491
+public art/cultural heritage,building reuse/preservation,17,0.447,0.507
+public art/cultural heritage,energy,20,0.444,0.441
+public realm/design,safety,18,0.439,0.479
+affordable housing,public art/cultural heritage,17,0.436,0.483
+economic development,safety,17,0.436,0.503
+mobility/access,green infrastructure,29,0.433,0.418
+parks/open space,vacant land,16,0.432,0.535
+vacant land,energy,15,0.429,0.521
+building reuse/preservation,vacant land,12,0.429,0.51
+equity,safety,22,0.423,0.373
+public engagement,public realm/design,17,0.415,0.445
+public engagement,mobility/access,29,0.414,0.328
+public engagement,zoning/land use,29,0.414,0.328
+affordable housing,vacant land,12,0.414,0.491
+public art/cultural heritage,governance/process,26,0.413,0.341
+equity,riverfront/watershed,18,0.409,0.449
+climate/resilience,riverfront/watershed,18,0.409,0.449
+parks/open space,zoning/land use,29,0.408,0.299
+mobility/access,energy,28,0.406,0.344
+affordable housing,building reuse/preservation,13,0.406,0.461
+public engagement,vacant land,15,0.405,0.494
+public art/cultural heritage,zoning/land use,28,0.4,0.315
+public engagement,building reuse/preservation,16,0.4,0.442
+riverfront/watershed,public art/cultural heritage,16,0.4,0.433
+neighborhood identity,economic development,12,0.4,0.463
+public realm/design,vacant land,12,0.4,0.473
+transit-oriented development,public realm/design,10,0.4,0.554
+climate/resilience,safety,21,0.396,0.331
+green infrastructure,building reuse/preservation,15,0.395,0.435
+safety,vacant land,15,0.395,0.481
+green infrastructure,zoning/land use,27,0.391,0.331
+transit-oriented development,neighborhood identity,9,0.391,0.528
+transit-oriented development,economic development,9,0.391,0.528
+equity,vacant land,16,0.39,0.486
+public engagement,riverfront/watershed,16,0.39,0.419
+building reuse/preservation,safety,16,0.39,0.428
+economic development,building reuse/preservation,12,0.387,0.443
+public engagement,governance/process,25,0.385,0.275
+public art/cultural heritage,economic development,15,0.385,0.429
+affordable housing,public realm/design,13,0.382,0.423
+riverfront/watershed,public realm/design,13,0.382,0.423
+mobility/access,public art/cultural heritage,27,0.38,0.272
+public engagement,safety,19,0.38,0.328
+public engagement,energy,18,0.375,0.335
+riverfront/watershed,energy,15,0.375,0.398
+affordable housing,economic development,12,0.375,0.425
+riverfront/watershed,neighborhood identity,12,0.375,0.425
+transit-oriented development,building reuse/preservation,9,0.375,0.511
+food access,building reuse/preservation,9,0.375,0.511
+transit-oriented development,food access,6,0.375,0.492
+equity,public realm/design,17,0.37,0.377
+public engagement,public art/cultural heritage,18,0.367,0.318
+neighborhood identity,safety,15,0.366,0.402
+public realm/design,energy,15,0.366,0.377
+green infrastructure,public art/cultural heritage,17,0.362,0.324
+public art/cultural heritage,safety,18,0.36,0.301
+affordable housing,transit-oriented development,9,0.36,0.495
+affordable housing,food access,9,0.36,0.495
+affordable housing,public engagement,15,0.357,0.369
+climate/resilience,vacant land,15,0.357,0.433
+affordable housing,riverfront/watershed,12,0.353,0.386
+affordable housing,green infrastructure,14,0.35,0.362
+affordable housing,parks/open space,15,0.349,0.356
+zoning/land use,public realm/design,23,0.348,0.377
+safety,energy,17,0.34,0.275
+climate/resilience,public realm/design,16,0.34,0.33
+safety,governance/process,23,0.338,0.17
+affordable housing,zoning/land use,22,0.333,0.365
+energy,governance/process,22,0.333,0.199
+parks/open space,neighborhood identity,14,0.333,0.351
+green infrastructure,neighborhood identity,13,0.333,0.353
+transit-oriented development,public art/cultural heritage,11,0.333,0.504
+economic development,food access,8,0.333,0.45
+mobility/access,public realm/design,22,0.328,0.33
+equity,building reuse/preservation,15,0.326,0.328
+climate/resilience,building reuse/preservation,15,0.326,0.328
+parks/open space,building reuse/preservation,14,0.326,0.329
+green infrastructure,governance/process,21,0.318,0.182
+building reuse/preservation,zoning/land use,21,0.318,0.353
+affordable housing,governance/process,19,0.317,0.307
+building reuse/preservation,energy,13,0.317,0.318
+mobility/access,riverfront/watershed,21,0.313,0.317
+riverfront/watershed,zoning/land use,21,0.313,0.317
+transit-oriented development,green infrastructure,10,0.312,0.459
+public realm/design,governance/process,19,0.311,0.278
+public engagement,neighborhood identity,13,0.31,0.313
+public art/cultural heritage,vacant land,12,0.308,0.343
+mobility/access,economic development,20,0.303,0.34
+economic development,zoning/land use,20,0.303,0.34
+food access,energy,10,0.303,0.448
+parks/open space,governance/process,21,0.3,0.088
+neighborhood identity,vacant land,9,0.3,0.34
+food access,public realm/design,8,0.296,0.405
+affordable housing,safety,13,0.289,0.258
+neighborhood identity,zoning/land use,19,0.284,0.291
+neighborhood identity,governance/process,17,0.283,0.274
+equity,transit-oriented development,11,0.282,0.444
+equity,food access,11,0.282,0.444
+climate/resilience,food access,11,0.282,0.444
+neighborhood identity,food access,7,0.28,0.372
+transit-oriented development,parks/open space,10,0.278,0.417
+transit-oriented development,safety,10,0.278,0.417
+parks/open space,food access,10,0.278,0.417
+equity,neighborhood identity,13,0.277,0.254
+climate/resilience,neighborhood identity,13,0.277,0.254
+green infrastructure,food access,9,0.273,0.391
+transit-oriented development,energy,9,0.265,0.38
+riverfront/watershed,food access,7,0.259,0.344
+mobility/access,vacant land,17,0.258,0.302
+zoning/land use,vacant land,17,0.258,0.302
+building reuse/preservation,governance/process,16,0.258,0.196
+affordable housing,mobility/access,18,0.257,0.173
+affordable housing,neighborhood identity,9,0.257,0.251
+public art/cultural heritage,food access,9,0.257,0.37
+transit-oriented development,climate/resilience,10,0.25,0.379
+public engagement,transit-oriented development,9,0.25,0.36
+public engagement,food access,9,0.25,0.36
+mobility/access,building reuse/preservation,17,0.243,0.158
+food access,safety,9,0.243,0.351
+economic development,governance/process,15,0.242,0.177
+neighborhood identity,energy,10,0.233,0.184
+mobility/access,neighborhood identity,16,0.229,0.142
+riverfront/watershed,governance/process,13,0.197,0.029
+vacant land,governance/process,11,0.175,0.067
+mobility/access,transit-oriented development,11,0.169,0.266
+mobility/access,food access,11,0.169,0.266
+transit-oriented development,zoning/land use,11,0.169,0.266
+food access,zoning/land use,11,0.169,0.266
+transit-oriented development,governance/process,8,0.136,0.13
+food access,governance/process,8,0.136,0.13
